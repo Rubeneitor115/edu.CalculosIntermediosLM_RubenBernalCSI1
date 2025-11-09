@@ -1,0 +1,39 @@
+<!-- Rubén Bernal Ramos, CSI1 -->
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Factores y Tabla de Múltiplos</title>
+		<link rel="stylesheet" href="estilos.css">
+	</head>
+	<body>
+		<main class="card" role="main">
+		<h1>Calculadora de factores y múltiplos</h1>
+		<p class="lead">Introduce un número entero y elige si quieres ver sus factores o sus primeros 10 múltiplos. Si el número es primo, se mostrará una etiqueta especial.</p>
+		
+		
+		<div class="row">
+		<input id="num" type="number" step="1" placeholder="Escribe un número entero (ej. 13)" aria-label="Número entero" />
+		<div class="controls">
+		<label class="choice"><input type="radio" name="mode" value="factors" checked/> Factores</label>
+		<label class="choice"><input type="radio" name="mode" value="multiples"/> Tabla (10 primeros múltiplos)</label>
+		<button id="calc" class="btn">Calcular</button>
+		<button id="clear" class="btn secondary">Limpiar</button>
+		</div>
+		</div>
+		
+		
+		<article id="result" class="output" aria-live="polite">
+		<div id="meta" class="muted">Ningún cálculo realizado aún.</div>
+		</article>
+		
+		
+		<footer class="note">Soporta números negativos (los factores mostrados usarán el valor absoluto; la tabla respeta el signo).</footer>
+		</main>
+		
+		
+		<script src="Script/scripts.js"></script>
+	</body>
+</html>
